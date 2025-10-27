@@ -1,0 +1,2 @@
+# AI-Based-Plant-Disease-Detection-Using-Raspberry-Pi-and-Drone-Image-Simulation
+This project uses Raspberry Pi and YOLO to detect plant diseases efficiently. The system captures real-time images through a camera, processes them locally, and identifies disease symptoms like leaf spots or discoloration. It then generates instant reports with detected disease types and accuracy scores. By automating detection.
